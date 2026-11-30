@@ -250,3 +250,24 @@ body {
         text-align: center; /* Align text to the center */
       }
   }
+/* Dynamic shopping cart counter */
+.cart {
+    position: relative;
+}
+
+.cart-quantity {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Disabled Add to Cart button */
+.product-button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+    color: white;
+}
